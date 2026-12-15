@@ -52,7 +52,7 @@
 <p class="eyebrow">Privacy Policy</p>
 <h1 style="font-size:clamp(1.8rem,1.4rem+2vw,2.5rem);margin-bottom:16px">隐私政策</h1>
 <div class="policy-meta">
-<p style="margin:0"><strong>生效日期</strong>：2026-12-13 · <strong>适用版本</strong>：CardMind v0.1.0 及后续版本 · <strong>最后更新</strong>：2026-12-13</p>
+<p style="margin:0"><strong>生效日期</strong>：2026-12-13 · <strong>适用版本</strong>：CardMind v0.1.0 及后续版本 · <strong>最后更新</strong>：2026-12-15</p>
 </div>
 
 <h2>0. 一句话总结</h2>
@@ -62,7 +62,7 @@
 <p>CardMind 由个人开发者 Alex Chen（下称「我们」）开发与运营。</p>
 <ul>
 <li>联系邮箱：<a href="mailto:alexcdever@gmail.com">alexcdever@gmail.com</a></li>
-<li>本政策适用于 CardMind 桌面端（Windows / macOS / Linux）与移动端（Android / iOS）应用，以及本官方网站</li>
+<li>本政策适用于 CardMind 桌面端（macOS / Windows）应用，以及本官方网站</li>
 </ul>
 
 <h2>2. 我们收集什么、不收集什么</h2>
@@ -86,7 +86,7 @@
 <tr><td>购买交付用的邮箱地址</td><td>你购买时提供</td><td>向你发送 license、客服与退款处理</td><td>法律法规要求的期限</td></tr>
 </tbody>
 </table>
-<p><strong>这些数据不含你的笔记内容</strong>，仅用于授权验证。license 有效性验证是应用与授权服务器之间唯一的周期性网络请求。</p>
+<p><strong>这些数据不含你的笔记内容</strong>，仅用于授权验证。license 有效性验证是应用与授权服务器之间唯一的周期性网络请求。CardMind 当前不限设备数，设备标识仅用于登记与吊销管理，不作为数量限制依据。违规使用或泄露的 license 可被吊销；应用联网验证时会感知吊销状态，此后联网功能停用，本地功能不受影响。</p>
 <h3>2.3 服务器自动记录</h3>
 <p>我们的中继服务器（relay）与授权验证服务器（licensing）在运行时会产生日志：</p>
 <ul>
@@ -108,7 +108,7 @@
 <thead><tr><th scope="col">服务器</th><th scope="col">位置</th><th scope="col">存储什么</th></tr></thead>
 <tbody>
 <tr><td>中继（relay.alexc.cn）</td><td>中国香港</td><td><strong>不存储任何用户数据</strong>，仅转发加密流量</td></tr>
-<tr><td>授权验证（licensing.alexc.cn）</td><td>中国香港（经 frp 转发至境内自有设备）</td><td>license 签发与激活记录、令牌哈希、设备数量</td></tr>
+<tr><td>授权验证（licensing.alexc.cn）</td><td>中国香港</td><td>授权签发记录：买家邮箱、license 哈希、订单备注、设备标识</td></tr>
 </tbody>
 </table>
 <p>中继服务器在技术上无法解密流量：它只做连接级转发，看不到明文。中继实现开源（<a href="https://github.com/alexcdever/cardmind-relay" rel="noopener">alexcdever/cardmind-relay</a>，MIT/Apache-2.0），可审查、可自部署。</p>
